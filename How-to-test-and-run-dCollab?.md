@@ -1,5 +1,3 @@
-# How to test and run dCollab?
-
 Whisper is currently an experimental feature of Ethereum 
 and is disabled by default in almost every Ethereum client 
 (at least until June 2020). Without the support of Whisper 
